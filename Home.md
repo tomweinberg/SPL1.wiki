@@ -5,7 +5,7 @@ __It is the first assignment in SPL course.__
 
 ***
 
- The code in in c++
+ The code is in c++
 
 [SPL161 WEB](https://www.cs.bgu.ac.il/~spl161/index.php?page=Main)
 

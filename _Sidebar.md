@@ -4,4 +4,4 @@
 
 **useful links**
 
-*[ASSIGNMENT PAGE](https://www.cs.bgu.ac.il/~spl161/index.php?page=Assignments.Assignment_1)
+* [ASSIGNMENT PAGE](https://www.cs.bgu.ac.il/~spl161/index.php?page=Assignments.Assignment_1)
